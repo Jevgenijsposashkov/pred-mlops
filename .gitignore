@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MLOps artifacts
+data/
+models/
+mlruns/
+mlartifacts/
+mlflow.db
+*.parquet
+*.pkl
+*.joblib
